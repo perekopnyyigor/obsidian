@@ -1,3 +1,8 @@
+---
+sr-due: 2026-12-27
+sr-interval: 10
+sr-ease: 270
+---
 ### пример
 
 ```kotlin
@@ -26,3 +31,4 @@ val a:Int = 15;
         in 20..29 -> println("a в диапазоне от 20 до 29")
     }
 ```
+#review
