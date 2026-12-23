@@ -1,6 +1,6 @@
 ---
-sr-due: 2026-12-22
-sr-interval: 3
+sr-due: 2026-12-31
+sr-interval: 8
 sr-ease: 250
 ---
 **do/does** _(present)_ -> **did** _(past)_: 
