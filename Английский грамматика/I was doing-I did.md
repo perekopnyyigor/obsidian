@@ -13,5 +13,9 @@ _past continuous_
 - Jack **was reading** a book when the phone rang.
 - **Were** you **watching** television when I phoned you?
 - It **wasn't raining** when I got up.
+
+
 в Past Continuous - ставится незаконченное действие
+
+
 «Он _читал_, когда зазвонил телефон» — _He **was reading** when the phone rang
