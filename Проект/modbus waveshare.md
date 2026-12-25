@@ -13,6 +13,7 @@
 | **CH08** (`0x0007`) | `01 05 00 07 FF 00 3D FB` | `01 05 00 07 00 00 7C 0B` |
 
 ## опрос
+
 ```pascal 
 modbus.down:="01 02 00 00 00 08 79 CC";
 ```
@@ -25,11 +26,7 @@ modbus.down:="01 05 00 00 FF 00 8C 3A";
 
 ## записать выход
 записать выход в переменную при включенном опросе
+
 ```pascal 
-IF get_value("clients/client3/modbus/up")<>0 THEN
-  BEGIN
-   test1:=1;
-    modbus_read_bool("01","02","00",input1);
-  END;
-END_IF
+modbus_read_bool("01","02","00",input1);
 ```
