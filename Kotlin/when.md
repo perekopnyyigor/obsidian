@@ -1,6 +1,6 @@
 ---
-sr-due: 2026-12-27
-sr-interval: 10
+sr-due: 2027-01-23
+sr-interval: 27
 sr-ease: 270
 ---
 ### пример
